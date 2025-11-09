@@ -1,0 +1,9 @@
+.vscode
+node_modules/
+/blob-report/
+.env
+.venv
+__pycache__
+temp
+test.ipynb
+poetry.lock
